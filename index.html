@@ -1,332 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meenu Singh | Data Scientist</title>
-  <meta name="description" content="Meenu Singh is a Data Scientist with 2+ years of experience building LLM agents, RAG, knowledge graphs, reinforcement learning and deep learning systems.">
-  <meta property="og:title" content="Meenu Singh | Data Scientist">
-  <meta property="og:description" content="LLM agents, RAG, knowledge graphs and deep learning, built with Python, FastAPI and AWS.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Meenu Singh | AI Engineer, Generative AI Engineer &amp; Data Scientist</title>
+  <meta name="description" content="Meenu Singh is an AI/ML engineer and data scientist in Bangalore building LLM agents, RAG systems, knowledge graphs and deep learning models with Python, FastAPI, Docker and AWS.">
   <link rel="stylesheet" href="index.css">
+
+  <!-- Small additions for the new Experience, grouped Skills and Certifications sections.
+       Colours inherit from your existing index.css so the theme stays the same. -->
+  <style>
+    .exp-item { margin-bottom: 22px; }
+    .exp-item:last-child { margin-bottom: 0; }
+    .exp-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 16px; align-items: baseline; }
+    .exp-company { font-weight: 700; font-size: 1.05em; }
+    .exp-date { opacity: 0.7; font-size: 0.9em; white-space: nowrap; }
+    .exp-role { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2px 16px; font-style: italic; opacity: 0.85; margin-top: 2px; }
+    .exp-item ul { margin: 8px 0 0 18px; padding: 0; }
+    .exp-item li { margin-bottom: 6px; line-height: 1.55; }
+    .exp-sub { margin-top: 14px; }
+    .skill-group { margin-bottom: 18px; }
+    .skill-group:last-child { margin-bottom: 0; }
+    .skill-group h3 { margin: 0 0 8px; font-size: 1rem; }
+    .cert-list { margin: 0; padding-left: 18px; }
+    .cert-list li { margin-bottom: 6px; }
+  </style>
 </head>
+
 <body>
 
-  <header>
-    <div class="wrap">
-      <a class="brand" href="#top">
-        <img src="profile.jpeg" alt="Meenu Singh">
-        <span>Meenu Singh</span>
-      </a>
-      <nav aria-label="Main">
-        <a href="#experience">Experience</a>
-        <a href="#work">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<header>
+  <div class="brand">
+    <div class="avatar">
+      <img src="profile.jpeg" alt="Meenu Singh">
     </div>
-  </header>
+    Meenu Singh
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
 
-  <main id="top">
+  <main class="container">
 
+    <!-- HERO -->
     <section class="hero">
-      <div class="wrap">
-        <p class="status">Available for Data Scientist roles</p>
-        <h1>Data scientist building LLM agents, RAG and deep learning systems.</h1>
-        <p class="lead">
-          Over 2 years at Hurrey Tech Ventures, I built recommenders, agentic AI,
-          retrieval systems and a knowledge graph, using Python, FastAPI and AWS.
-        </p>
-        <div class="cta">
-          <a class="btn primary" href="#contact">Get in touch</a>
-          <a class="btn ghost" href="Meenu_s_resume.pdf" target="_blank" rel="noopener">Resume</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/itsmeenu/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn ghost" href="https://github.com/Meenu-12345" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn ghost" href="https://leetcode.com/u/RachelSingh123/" target="_blank" rel="noopener">LeetCode</a>
+      <div class="intro card">
+        <div class="profile-img">
+          <img src="profile.jpeg" alt="Meenu Singh">
         </div>
-
-        <div class="stage">
-    <svg class="graph" viewBox="0 0 480 440" role="group"
-         aria-label="Graph of the areas I work in. Select a node to read what I built.">
-      <circle class="orbit" cx="240" cy="220" r="150"/>
-      <g class="spokes">
-        <line data-k="orch" x1="240" y1="220" x2="240" y2="70"/>
-        <line data-k="rag" x1="240" y1="220" x2="346" y2="114"/>
-        <line data-k="kg" x1="240" y1="220" x2="390" y2="220"/>
-        <line data-k="cls" x1="240" y1="220" x2="346" y2="326"/>
-        <line data-k="rl" x1="240" y1="220" x2="240" y2="370"/>
-        <line data-k="service" x1="240" y1="220" x2="134" y2="326"/>
-        <line data-k="eval" x1="240" y1="220" x2="90" y2="220"/>
-        <line data-k="llm" x1="240" y1="220" x2="134" y2="114"/>
-      </g>
-      <circle class="center" cx="240" cy="220" r="44"/>
-      <text class="ctext" x="240" y="218">Data</text>
-      <text class="ctext" x="240" y="235">scientist</text>
-      <g class="hot" data-k="orch" role="button" tabindex="0" aria-label="LLM agents">
-        <circle class="hit" cx="240" cy="70" r="28"/>
-        <circle class="dot" cx="240" cy="70" r="11"/>
-        <text x="240" y="48">LLM agents</text>
-      </g>
-      <g class="hot" data-k="rag" role="button" tabindex="0" aria-label="RAG">
-        <circle class="hit" cx="346" cy="114" r="28"/>
-        <circle class="dot" cx="346" cy="114" r="11"/>
-        <text x="346" y="92">RAG</text>
-      </g>
-      <g class="hot" data-k="kg" role="button" tabindex="0" aria-label="Knowledge graph">
-        <circle class="hit" cx="390" cy="220" r="28"/>
-        <circle class="dot" cx="390" cy="220" r="11"/>
-        <text x="390" y="254">Knowledge graph</text>
-      </g>
-      <g class="hot" data-k="cls" role="button" tabindex="0" aria-label="Concept classifier">
-        <circle class="hit" cx="346" cy="326" r="28"/>
-        <circle class="dot" cx="346" cy="326" r="11"/>
-        <text x="346" y="360">Concept classifier</text>
-      </g>
-      <g class="hot" data-k="rl" role="button" tabindex="0" aria-label="Reinforcement learning">
-        <circle class="hit" cx="240" cy="370" r="28"/>
-        <circle class="dot" cx="240" cy="370" r="11"/>
-        <text x="240" y="404">Reinforcement learning</text>
-      </g>
-      <g class="hot" data-k="service" role="button" tabindex="0" aria-label="FastAPI and AWS">
-        <circle class="hit" cx="134" cy="326" r="28"/>
-        <circle class="dot" cx="134" cy="326" r="11"/>
-        <text x="134" y="360">FastAPI and AWS</text>
-      </g>
-      <g class="hot" data-k="eval" role="button" tabindex="0" aria-label="Evaluation">
-        <circle class="hit" cx="90" cy="220" r="28"/>
-        <circle class="dot" cx="90" cy="220" r="11"/>
-        <text x="90" y="254">Evaluation</text>
-      </g>
-      <g class="hot" data-k="llm" role="button" tabindex="0" aria-label="Fine-tuning">
-        <circle class="hit" cx="134" cy="114" r="28"/>
-        <circle class="dot" cx="134" cy="114" r="11"/>
-        <text x="134" y="92">Fine-tuning</text>
-      </g>
-    </svg>
-          <div class="detail" aria-live="polite">
-            <h2 id="dTitle"></h2>
-            <p id="dText"></p>
-            <ul class="tags" id="dTags"></ul>
-            <p class="hint">Select a node to see what I built.</p>
+        <div class="intro-text">
+          <div class="kicker">Open to AI / ML engineering roles</div>
+          <h1>Building LLM agents, RAG systems and ML models</h1>
+          <p class="lead">I'm Meenu, a Data Scientist and AI/ML engineer in Bangalore. I design agentic workflows, retrieval-augmented generation (RAG) pipelines, knowledge graphs and deep learning models, and ship them as FastAPI services on Docker and AWS. Before moving into AI, I spent time in EdTech and FinTech business operations, which keeps me focused on what real users and teams actually need.</p>
+          <div class="cta">
+            <a class="btn" href="https://github.com/Meenu-12345" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/itsmeenu/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn" href="mailto:meenusingh8532@gmail.com">Email</a>
           </div>
         </div>
       </div>
-    </section>
 
-    <section id="about" class="alt">
-      <div class="wrap">
-        <h2>About</h2>
-        <div class="about">
-          <p>I build machine learning systems that work in production, not only in notebooks. My work covers recommendation with reinforcement learning, LLM agents and retrieval, and deep learning for language understanding.</p>
-          <p>I joined Hurrey Tech Ventures as a Data Science Intern, received a full-time offer, and then worked as a Data Scientist for a further year. I enjoy problems where the model, the data and the service around them all have to work together.</p>
+      <div class="card metrics-container">
+        <div class="metrics">
+          <div class="tile"><div class="kicker">Experience</div><div class="value">4 years</div><div class="muted">Professional</div></div>
+          <div class="tile"><div class="kicker">AI / ML</div><div class="value">~2 years</div><div class="muted">LLMs, RAG, agents</div></div>
+          <div class="tile"><div class="kicker">Stack</div><div class="value">Py • FastAPI • AWS</div><div class="muted">LangChain / LangGraph</div></div>
         </div>
       </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>I'm a Data Scientist working on LLM-powered products at Hurrey Tech Ventures. My work covers agentic workflows with LangChain and LangGraph, RAG pipelines on FAISS and Pinecone, LoRA fine-tuning, and a YAGO-based knowledge graph with a deep learning classifier that powers personalised learning recommendations.</p>
+        <p>I started with a B.Tech in Computer Science, spent my early career in operations roles handling CRM data, reporting and cross-team coordination, then taught myself Python, machine learning, deep learning and NLP and moved into data science through an internship, where I built a reinforcement learning topic recommender. I was converted to a full-time Data Scientist after six months.</p>
+        <p>I care about evaluation as much as building: I compare prompt, retrieval and model changes by measuring answer quality and hallucination, and I document assumptions so results are reproducible.</p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
     <section id="experience">
-      <div class="wrap">
-        <h2>Experience</h2>
-        <ol class="timeline">
-          <li>
-            <h3>Data Scientist</h3>
-            <p class="meta">Hurrey Tech Ventures Private Limited &middot; Sep 2025 to Dec 2026</p>
-            <ul>
-              <li>Designed and built LLM orchestration and agentic AI workflows with LangChain and LangGraph.</li>
-              <li>Built retrieval-augmented generation pipelines on FAISS and Pinecone.</li>
-              <li>Evaluated LLM and RAG output quality, including hallucination, and fine-tuned models with LoRA.</li>
-              <li>Built a knowledge graph on YAGO.</li>
-              <li>Developed a deep learning classifier that identifies which YAGO nodes are academic concepts, enabling personalised recommendations and answers matched to each user&rsquo;s understanding.</li>
-              <li>Deployed FastAPI services with Docker on AWS.</li>
-              <!-- Add one or two measurable outcomes here: accuracy, latency, users, time saved. -->
-            </ul>
-          </li>
-          <li>
-            <h3>Data Science Intern</h3>
-            <p class="meta">Hurrey Tech Ventures Private Limited &middot; Mar 2025 to Aug 2025</p>
-            <ul>
-              <li>Built a reinforcement learning model that recommends which topics a teacher should teach and a student should learn next.</li>
-              <li>Received a full-time offer after the six-month internship.</li>
-            </ul>
-          </li>
-        </ol>
-      </div>
-    </section>
+      <h2>Experience</h2>
+      <div class="card">
 
-    <section id="work" class="alt">
-      <div class="wrap">
-        <h2>Selected work</h2>
-        <div class="grid">
-          <article class="card">
-            <h3>Concept classifier</h3>
-            <p>A deep learning model that classifies whether a YAGO node is an academic concept. Only concept nodes drive recommendations and personalisation, so each user gets answers that match their understanding.</p>
-            <ul class="tags"><li>Deep learning</li><li>NLP</li><li>YAGO</li><li>PyTorch</li></ul>
-          </article>
-          <article class="card">
-            <h3>YAGO knowledge graph</h3>
-            <p>A knowledge graph that connects entities and concepts, so that other models can query and reuse them.</p>
-            <ul class="tags"><li>Knowledge graphs</li><li>YAGO</li><li>Python</li></ul>
-          </article>
-          <article class="card">
-            <h3>Adaptive topic recommender</h3>
-            <p>A reinforcement learning model that recommends which topics a teacher should teach and a student should learn next.</p>
-            <ul class="tags"><li>Reinforcement learning</li><li>Python</li></ul>
-          </article>
-          <article class="card">
-            <h3>LLM agents and RAG</h3>
-            <p>Agentic workflows and retrieval-augmented generation that let LLMs call tools and answer from trusted sources, served as FastAPI services on AWS.</p>
-            <ul class="tags"><li>LangChain</li><li>LangGraph</li><li>FAISS</li><li>Pinecone</li><li>LoRA</li><li>Docker</li><li>FastAPI</li><li>AWS</li></ul>
-          </article>
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-company">Hurrey Tech Ventures Private Limited</span>
+            <span class="exp-date">Mar 2025 – Present</span>
+          </div>
+          <div class="exp-role"><span>Data Scientist</span><span>Sep 2025 – Present</span></div>
+          <ul>
+            <li>Designed LLM orchestration and agentic workflows with LangChain and LangGraph that plan multi-step tasks, call tools and return grounded answers.</li>
+            <li>Built RAG pipelines on FAISS and Pinecone and evaluated retrieval quality, answer relevance and hallucination across prompt, retrieval and model configurations.</li>
+            <li>Fine-tuned language models with LoRA for domain-specific applications.</li>
+            <li>Built a YAGO-based knowledge graph and a deep learning classifier that identifies academic concepts, supporting personalised learning recommendations.</li>
+            <li>Developed and deployed AI services using Python, FastAPI, Docker and AWS.</li>
+          </ul>
+          <div class="exp-role exp-sub"><span>Data Science Intern</span><span>Mar 2025 – Aug 2025</span></div>
+          <ul>
+            <li>Built a reinforcement learning recommendation system that suggests the next topics for students to learn and teachers to teach. Converted to a full-time role after six months.</li>
+          </ul>
         </div>
-        <p class="note">This work was built for an employer, so the code is private. I&rsquo;m happy to walk through the design in an interview.</p>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-company">Independent Data Science Study</span>
+            <span class="exp-date">Dec 2024 – Feb 2025</span>
+          </div>
+          <ul>
+            <li>Self-directed learning in Python, SQL, machine learning, deep learning and NLP, applied in hands-on projects (see Projects below).</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-company">Stockify</span>
+            <span class="exp-date">Jul 2024 – Dec 2024</span>
+          </div>
+          <div class="exp-role"><span>Business Associate, FinTech</span></div>
+          <ul>
+            <li>Maintained customer and business records in CRM platforms and Excel, supporting operational tracking, data validation and reporting.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-company">Infinity Learn</span>
+            <span class="exp-date">Sep 2022 – Feb 2024</span>
+          </div>
+          <div class="exp-role"><span>Business Associate, EdTech</span></div>
+          <ul>
+            <li>Managed customer and operational records in CRM platforms and Excel, and reported on performance and conversions.</li>
+            <li>Coordinated with cross-functional teams to support data accuracy and resolve operational issues.</li>
+          </ul>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <span class="exp-company">Hitachi Systems India</span>
+            <span class="exp-date">Oct 2021 – Mar 2022</span>
+          </div>
+          <div class="exp-role"><span>Management Trainee, R&amp;D</span></div>
+          <ul>
+            <li>Supported R&amp;D team activities involving IT operations, technical coordination and service management.</li>
+            <li>Used the Kaseya server platform to monitor service tickets, track issue status and manage ticket updates.</li>
+            <li>Categorised, documented and followed up on technical support tickets, and supported routine reporting on outstanding issues.</li>
+          </ul>
+        </div>
+
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section id="skills">
-      <div class="wrap">
-        <h2>Skills</h2>
-        <p class="intro">Grouped by what I use them for. The line under each heading says where I used them.</p>
-        <div class="stack">
-          <div class="layer">
-            <div>
-              <h3>Generative AI and agents</h3>
-              <p>LLM, agent and RAG systems built at Hurrey Tech.</p>
-            </div>
-            <ul class="tags"><li>LLM orchestration</li><li>Agentic AI</li><li>RAG</li><li>LangChain</li><li>LangGraph</li><li>Prompt engineering</li><li>LLM evaluation</li><li>LoRA fine-tuning</li></ul>
-          </div>
-          <div class="layer">
-            <div>
-              <h3>Machine learning and deep learning</h3>
-              <p>The recommender, the concept classifier and my personal projects.</p>
-            </div>
-            <ul class="tags"><li>Reinforcement learning</li><li>PyTorch</li><li>TensorFlow / Keras</li><li>Scikit-learn</li><li>CNN</li><li>RNN / BiLSTM</li><li>Feature engineering</li><li>Model evaluation</li></ul>
-          </div>
-          <div class="layer">
-            <div>
-              <h3>NLP, retrieval and knowledge graphs</h3>
-              <p>The YAGO knowledge graph, RAG retrieval and text projects.</p>
-            </div>
-            <ul class="tags"><li>Knowledge graphs</li><li>YAGO</li><li>NLP</li><li>spaCy</li><li>NLTK</li><li>TF-IDF</li><li>Vector search</li><li>FAISS</li><li>Pinecone</li></ul>
-          </div>
-          <div class="layer">
-            <div>
-              <h3>Data and backend</h3>
-              <p>Every project, plus the services that serve my models.</p>
-            </div>
-            <ul class="tags"><li>Python</li><li>FastAPI</li><li>SQL</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li></ul>
-          </div>
-          <div class="layer">
-            <div>
-              <h3>Cloud and deployment</h3>
-              <p>Deploying services at Hurrey Tech.</p>
-            </div>
-            <ul class="tags"><li>AWS</li><li>Docker</li><li>Git</li></ul>
-          </div>
-        </div>
-      </div>
+      <h2>Skills</h2>
+      <div class="card" id="skillsContainer"></div>
     </section>
 
-    <section id="projects" class="alt">
-      <div class="wrap">
-        <h2>Personal projects</h2>
-        <ul class="rows">
-          <li><strong>Fake News Detection</strong><span>Classifies news articles as fake or real using TF-IDF features and BiLSTM models.</span><a href="https://github.com/Meenu-12345/Fake-News-Detection" target="_blank" rel="noopener">Code</a></li>
-          <li><strong>Potato Disease Classification</strong><span>A CNN that classifies potato leaf diseases from images.</span><a href="https://github.com/Meenu-12345/Potato-Disease-Classification" target="_blank" rel="noopener">Code</a></li>
-          <li><strong>Tweet Analysis</strong><span>Classifies tweets using TF-IDF features and logistic regression.</span><a href="https://github.com/Meenu-12345/Tweet-Analysis" target="_blank" rel="noopener">Code</a></li>
-          <li><strong>Loan Approval Predictor</strong><span>Predicts loan approval from income, credit history and assets.</span><a href="https://github.com/Meenu-12345/Loan-Approval-Predictor" target="_blank" rel="noopener">Code</a></li>
-          <li><strong>Wine Quality Check</strong><span>Predicts wine quality from physicochemical features and compares several models.</span><a href="https://github.com/Meenu-12345/Wine-Quality-Check" target="_blank" rel="noopener">Code</a></li>
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="muted">Open-source projects from my learning journey. My production LLM, RAG and agent work at Hurrey is described under Experience.</p>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education">
+      <h2>Education &amp; Certifications</h2>
+      <div class="card">
+        <p><strong>Bachelor of Technology, Computer Science Engineering</strong><br>
+        Shivalik College of Engineering, Dehradun, India · Sep 2018 – Jul 2022</p>
+        <ul class="cert-list">
+          <li>Temporal 101 (Temporal)</li>
+          <li>Deep Learning A-Z 2025 (Udemy)</li>
+          <li>Python for Data Science and ML Bootcamp (Udemy)</li>
+          <li>LeetCode: 155+ Python and 50 SQL problems solved, Top SQL 50 badge (<a href="https://leetcode.com/u/RachelSingh123/" target="_blank" rel="noopener">profile</a>)</li>
         </ul>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact">
-      <div class="wrap contact">
-        <h2>Let&rsquo;s talk.</h2>
-        <p>I&rsquo;m looking for a Data Scientist role where I can work on LLM, RAG and deep learning problems.</p>
-        <div class="cta">
-          <a class="btn primary" href="mailto:meenusingh8532@gmail.com">meenusingh8532@gmail.com</a>
-          <a class="btn ghost" href="https://www.linkedin.com/in/itsmeenu/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn ghost" href="https://leetcode.com/u/RachelSingh123/" target="_blank" rel="noopener">LeetCode</a>
+      <h2>Contact</h2>
+      <div class="contact">
+        <div class="panel card">
+          <h3>Let's Talk</h3>
+          <p class="muted">Open to AI / ML engineering and data science roles, and to collaborating on LLM, RAG and agentic AI projects.</p>
+          <p><strong>Email</strong>: <a href="mailto:meenusingh8532@gmail.com">meenusingh8532@gmail.com</a></p>
+          <p><strong>Location</strong>: Bangalore, India</p>
         </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="alt">
-    <div class="wrap">&copy; <span id="year"></span> Meenu Singh</div>
+  <footer>
+    © <span id="year"></span> Meenu Singh. Built with ❤ on GitHub Pages.
   </footer>
 
   <script>
+    // Set current year
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    const PARTS = {
-      orch: ['LLM orchestration and agents',
-        'I built agentic workflows in which an LLM plans each step, calls tools and combines the results into a single answer.',
-        ['LangChain', 'LangGraph', 'Prompt engineering']],
-      rag: ['Retrieval-augmented generation',
-        'I built RAG pipelines that ground answers in retrieved domain data instead of relying on the model\u2019s memory alone.',
-        ['RAG', 'FAISS', 'Pinecone']],
-      kg: ['Knowledge graph on YAGO',
-        'I built a knowledge graph on YAGO that connects entities and concepts, so that other models can query and reuse them.',
-        ['Knowledge graphs', 'YAGO', 'Python']],
-      cls: ['Concept classifier',
-        'A deep learning model that classifies whether a YAGO node is an academic concept. Only concept nodes drive recommendations and personalisation, so each user gets answers that match their understanding.',
-        ['Deep learning', 'NLP', 'YAGO']],
-      rl: ['Reinforcement learning recommender',
-        'Built during my internship. The model recommends which topics a teacher should teach and a student should learn next.',
-        ['Reinforcement learning', 'Python']],
-      service: ['FastAPI services on AWS',
-        'I exposed models and agents as FastAPI services, packaged them with Docker and deployed them on AWS.',
-        ['FastAPI', 'Docker', 'AWS']],
-      eval: ['LLM and RAG evaluation',
-        'I measured answer quality and hallucination, so that changes to prompts, retrieval or models could be checked.',
-        ['LLM evaluation', 'Prompt engineering']],
-      llm: ['LLM fine-tuning',
-        'I fine-tuned language models with LoRA so that they fit a specific domain task.',
-        ['LoRA', 'LLMs']]
-    };
-    const ORDER = ['orch', 'rag', 'kg', 'cls', 'rl', 'service', 'eval', 'llm'];
-    const nodes = document.querySelectorAll('.hot');
-    const spokes = document.querySelectorAll('.spokes line');
+    // Skills, grouped to match the resume
+    const SKILL_GROUPS = [
+      { name: 'Programming & Data', items: ['Python', 'SQL', 'MongoDB', 'Pandas', 'NumPy', 'Excel', 'Data Structures & Algorithms'] },
+      { name: 'Generative AI & Agentic AI', items: ['LLMs', 'Agentic AI', 'RAG', 'LangChain', 'LangGraph', 'Prompt Engineering', 'LLM Evaluation', 'LoRA Fine-tuning'] },
+      { name: 'Machine Learning & Deep Learning', items: ['Reinforcement Learning', 'CNN', 'RNN', 'BiLSTM', 'NLP', 'PyTorch', 'TensorFlow / Keras', 'Scikit-learn', 'Feature Engineering', 'Model Evaluation'] },
+      { name: 'Vector Databases & Knowledge Graphs', items: ['FAISS', 'Pinecone', 'YAGO'] },
+      { name: 'Backend & Deployment', items: ['FastAPI', 'REST APIs', 'Docker', 'AWS', 'Git'] },
+      { name: 'Data Visualization', items: ['Matplotlib', 'Seaborn'] }
+    ];
 
-    function show(key) {
-      const [title, text, tags] = PARTS[key];
-      document.getElementById('dTitle').textContent = title;
-      document.getElementById('dText').textContent = text;
-      document.getElementById('dTags').replaceChildren(...tags.map(t => {
-        const li = document.createElement('li');
-        li.textContent = t;
-        return li;
-      }));
-      nodes.forEach(n => n.classList.toggle('on', n.dataset.k === key));
-      spokes.forEach(l => l.classList.toggle('act', l.dataset.k === key));
-    }
-
-    let timer = null;
-    function stop() {
-      if (timer) { clearInterval(timer); timer = null; }
-    }
-    function choose(key) { stop(); show(key); }
-
-    nodes.forEach(n => {
-      n.addEventListener('click', () => choose(n.dataset.k));
-      n.addEventListener('keydown', e => {
-        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(n.dataset.k); }
+    const skillsEl = document.getElementById('skillsContainer');
+    SKILL_GROUPS.forEach(group => {
+      const wrap = document.createElement('div');
+      wrap.className = 'skill-group';
+      const title = document.createElement('h3');
+      title.textContent = group.name;
+      const tags = document.createElement('div');
+      tags.className = 'skill-tags';
+      group.items.forEach(skill => {
+        const span = document.createElement('span');
+        span.className = 'tag';
+        span.textContent = skill;
+        tags.appendChild(span);
       });
+      wrap.appendChild(title);
+      wrap.appendChild(tags);
+      skillsEl.appendChild(wrap);
     });
 
-    show('orch');
-    // Walk through the nodes once on load, unless the visitor prefers reduced motion or takes over.
-    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      let i = 0;
-      timer = setInterval(() => {
-        i += 1;
-        if (i >= ORDER.length) { stop(); return; }
-        show(ORDER[i]);
-      }, 3500);
-    }
+    // Projects
+    const PROJECTS = [
+      {
+        "title": "Fake News Detection",
+        "blurb": "A machine learning project that classifies news articles as fake or real using TF-IDF features and BiLSTM models.",
+        "tech": ["Python", "scikit-learn", "TensorFlow", "BiLSTM", "TF-IDF"],
+        "repo": "https://github.com/Meenu-12345/Fake-News-Detection"
+      },
+      {
+        "title": "Potato Disease Classification",
+        "blurb": "A deep learning project that classifies potato leaf diseases using Convolutional Neural Networks and image preprocessing.",
+        "tech": ["Python", "TensorFlow", "Keras", "CNN", "OpenCV"],
+        "repo": "https://github.com/Meenu-12345/Potato-Disease-Classification"
+      },
+      {
+        "title": "Tweet Analysis",
+        "blurb": "A machine learning project that analyzes and classifies tweets using TF-IDF features and Logistic Regression models.",
+        "tech": ["Python", "scikit-learn", "TF-IDF", "Logistic Regression"],
+        "repo": "https://github.com/Meenu-12345/Tweet-Analysis"
+      },
+      {
+        "title": "Loan Approval Predictor",
+        "blurb": "A machine learning project that predicts loan approval status from applicant details such as income, credit history and assets using classification models.",
+        "tech": ["Python", "scikit-learn", "Pandas", "KNN", "Logistic Regression"],
+        "repo": "https://github.com/Meenu-12345/Loan-Approval-Predictor"
+      },
+      {
+        "title": "Wine Quality Check",
+        "blurb": "A machine learning project that predicts wine quality from physicochemical features such as acidity, sugar and alcohol content using multiple ML models.",
+        "tech": ["scikit-learn", "Random Forest", "Gradient Boosting", "SVM", "Logistic Regression", "KNN", "Naive Bayes"],
+        "repo": "https://github.com/Meenu-12345/Wine-Quality-Check"
+      }
+    ];
+
+    const grid = document.getElementById('projectGrid');
+    PROJECTS.forEach(p => {
+      const card = document.createElement('article');
+      card.className = 'project card';
+      card.innerHTML = `
+<h3>${p.title}</h3>
+<p>${p.blurb}</p>
+<div class="badges">${p.tech.map(t => `<span class="badge">${t}</span>`).join('')}</div>
+<div class="links">
+<a class="btn" href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+`;
+      grid.appendChild(card);
+    });
   </script>
+
 </body>
+
 </html>
